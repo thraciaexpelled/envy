@@ -5,8 +5,8 @@ author:
   entropism98
 
 usage:
-  (envyc) ./envyc <filename>.envy   (WIP)
-  (envy) ./envy <filename>.nvo      (WIP, not implemented yet)
+  (envyc) ./EnvyCompile <filename>.envy   (WIP)
+  (envy)  ./Envy <filename>.nvo            (WIP, not implemented yet)
 
 info: (as of v0.1.0; subject to changes)
   '>' : move 'a' to 'b'       (declared automatically)

@@ -1,0 +1,4 @@
+D:/Works/envy-cpp/build-envyc/CMakeFiles/EnvyCompilerCore.dir
+D:/Works/envy-cpp/build-envyc/CMakeFiles/EnvyCompile.dir
+D:/Works/envy-cpp/build-envyc/CMakeFiles/edit_cache.dir
+D:/Works/envy-cpp/build-envyc/CMakeFiles/rebuild_cache.dir

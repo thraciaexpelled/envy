@@ -1,0 +1,2 @@
+C:/msys64/ucrt64/bin/ar.exe qc libEnvyCompilerCore.a CMakeFiles/EnvyCompilerCore.dir/Source/Compiler.cpp.obj CMakeFiles/EnvyCompilerCore.dir/Source/Scanner.cpp.obj
+C:/msys64/ucrt64/bin/ranlib.exe libEnvyCompilerCore.a
