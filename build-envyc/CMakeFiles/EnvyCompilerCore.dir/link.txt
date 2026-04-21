@@ -1,2 +1,0 @@
-/usr/bin/ar qc libEnvyCompilerCore.a CMakeFiles/EnvyCompilerCore.dir/Source/Compiler.cpp.o CMakeFiles/EnvyCompilerCore.dir/Source/Scanner.cpp.o
-/usr/bin/ranlib libEnvyCompilerCore.a
