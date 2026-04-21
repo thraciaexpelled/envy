@@ -6,7 +6,7 @@
 typedef struct {
   std::string filename;
   std::string source;
-  std::string output_filename;  // TODO(!): implement cli parser or use getopt to get output filename
+  std::string output_filename;
 } EnvyCompilerOptions;
 
 class EnvyCompiler

@@ -1,6 +1,9 @@
 #ifndef E_C_SCANNERTYPEDEFS_H
 #define E_C_SCANNERTYPEDEFS_H
 
+#include <cereal/archives/binary.hpp>
+#include <cereal/types/vector.hpp>
+
 #include <vector>
 
 enum class Token
@@ -11,12 +14,19 @@ enum class Token
   Literal,
 };
 
-typedef struct {
+struct TokenPair
+{
   char repr;
   Token type;
-} TokenPair;
 
-typedef std::vector<TokenPair> ScannedLine;
-typedef std::vector<ScannedLine> ScannedLines;
+  template <class Archive>
+  void serialize(Archive& ar)
+  {
+    ar(repr, type);
+  }
+};
+
+using ScannedLine = std::vector<TokenPair>;
+using ScannedLines = std::vector<ScannedLine>;
 
 #endif // E_C_SCANNERTYPEDEFS_H
