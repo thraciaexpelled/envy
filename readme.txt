@@ -1,4 +1,4 @@
-envy: (version 0.2.0)
+envy: (version 0.3.0)
   human-readable bytecode experiment
 
 author:
