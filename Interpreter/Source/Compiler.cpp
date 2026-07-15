@@ -1,4 +1,4 @@
-#include <cereal/archives/binary.hpp>
+#include <cereal/archives/json.hpp>
 #include <cereal/types/vector.hpp>
 
 #include <cstdio>
@@ -27,6 +27,7 @@ auto EnvyCompiler::StartCompilation() -> int
 
   std::fprintf(stderr, "Serializing scanner output to %s.\n", this->output_filename.c_str());
 
+  // TODO: get error message and print it
   {
     std::ofstream output_stream(this->output_filename, std::ios::binary);
     if (!output_stream.is_open())

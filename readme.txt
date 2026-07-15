@@ -13,7 +13,7 @@ info: (as of v0.1.0; subject to changes)
   '+' : increment 'a' by 'b'  (declared automatically)
   '.' : print last computation to the standard output
 
-dependenceies:
+dependenceies: (vendored as of v0.4.0)
   cereal - header only c++ data serialization library
 
 license:

@@ -8,6 +8,7 @@ set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
 add_library(EnvyCompilerCore Source/Compiler.cpp Source/Scanner.cpp)
 target_include_directories(EnvyCompilerCore PUBLIC ${CMAKE_CURRENT_SOURCE_DIR}/..)
+target_include_directories(EnvyCompilerCore PUBLIC ${CMAKE_CURRENT_SOURCE_DIR}/../Vendor)
 
 add_executable(EnvyCompile Source/Main.cpp)
 

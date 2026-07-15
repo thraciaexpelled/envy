@@ -46,7 +46,6 @@ auto main(int argc, char *argv[]) -> int
     return -1;
   }
 
-
   /*
   EnvyCompilerOptions e = {
     .filename = argv[1],

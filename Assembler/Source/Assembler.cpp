@@ -1,4 +1,4 @@
-#include <cereal/archives/binary.hpp>
+#include <cereal/archives/json.hpp>
 #include <cereal/types/vector.hpp>
 
 #include <cstdio>
@@ -29,6 +29,9 @@ Assembler::Assembler(AssemblerOptions *a)
 
 auto Assembler::StartAssembly() -> int
 {
+  std::printf("Assembling:      %s\n", this->input.c_str());
+  std::printf("Assembly target: %s\n\n", this->target.c_str());
+
   ScannedLines scanned_lines = this->output_scan;
   for (int line_count = 0; line_count < scanned_lines.size(); line_count += 1)
   {

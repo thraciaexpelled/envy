@@ -8,6 +8,7 @@ set(CMAKE_CXX_STANDARD_REQUIRED ON)
 
 add_library(EnvyAssemblerCore Source/Assembler.cpp)
 target_include_directories(EnvyAssemblerCore PUBLIC ${CMAKE_CURRENT_SOURCE_DIR}/..)
+target_include_directories(EnvyAssemblerCore PUBLIC ${CMAKE_CURRENT_SOURCE_DIR}/../Vendor)
 
 add_executable(Envy Source/Main.cpp)
 
