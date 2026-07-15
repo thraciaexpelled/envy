@@ -34,6 +34,7 @@ Scanner::Scanner(std::string _filename, std::string _source)
   current_position = 0;
 }
 
+// TODO: add support for more tokens
 auto Scanner::ScanTokens() -> ScannedLines
 {
   assert(!this->source.empty());

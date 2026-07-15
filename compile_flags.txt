@@ -1,2 +1,3 @@
 -I.
 -IVendor/
+-std=c++20
