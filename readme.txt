@@ -1,3 +1,5 @@
+WARNING: you are in the backup-commits branch. nothing in this branch works.
+
 envy: (version 0.3.0)
   human-readable bytecode experiment
 
